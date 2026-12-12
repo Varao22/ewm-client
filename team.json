@@ -1,9 +1,22 @@
 {
-    "version":  2,
+    "version":  8,
     "owners":  [
-                   "Varao222"
+                   "V3rbackener",
+                   "Varao222",
+                   "zsaifTV"
                ],
+    "members":  [
+                    "V3rbackener",
+                    "zsaifTV"
+                ],
     "creators":  [
-
+                     {
+                         "name":  "V3rbackener",
+                         "code":  "NETH"
+                     },
+                     {
+                         "name":  "zsaifTV",
+                         "code":  "SAIF"
+                     }
                  ]
 }
