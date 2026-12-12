@@ -1,0 +1,15 @@
+{
+    "version":  1,
+    "prices":  {
+                   "minecraft:copper_axe":  15000,
+                   "minecraft:end_stone":  46.8,
+                   "minecraft:glowstone_dust":  227.5,
+                   "minecraft:redstone_torch":  5000,
+                   "minecraft:spruce_wood":  3020.8333333333335,
+                   "minecraft:waxed_copper_grate":  50,
+                   "minecraft:waxed_cut_copper":  1000,
+                   "minecraft:wooden_hoe":  2000,
+                   "minecraft:wooden_shovel":  2000,
+                   "minecraft:wooden_spear":  49000
+               }
+}
